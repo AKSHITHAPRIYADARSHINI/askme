@@ -261,7 +261,7 @@ meditrack-wound-healing/
 ## 🎓 Academic Background
 
 This project builds on research in:
-- Real-time computer vision systems (inspired by [Using Computer Vision and Artificial Intelligence to Track the Healing of Severe Burns](lhttps://pubmed.ncbi.nlm.nih.gov/38126807/))
+- Real-time computer vision systems (inspired by [Using Computer Vision and Artificial Intelligence to Track the Healing of Severe Burns](https://pubmed.ncbi.nlm.nih.gov/38126807/))
 - Hardware-accelerated CNN architectures (ECE 588 coursework)
 - Edge computing for medical applications
 
@@ -305,5 +305,6 @@ For questions or collaboration:
 ---
 
 **Built with ❤️ for Hack With Chicago 2.0**
+
 
 
