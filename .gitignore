@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+*.egg-info/
+
+# Environment
+.env
+
+# Data Files
+data/outputs/*
+!data/outputs/.gitkeep
+*.jsonl
+*.csv
+
+# Models
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
