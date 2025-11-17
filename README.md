@@ -262,7 +262,7 @@ meditrack-wound-healing/
 
 This project builds on research in:
 - Real-time computer vision systems (inspired by [Using Computer Vision and Artificial Intelligence to Track the Healing of Severe Burns](https://pubmed.ncbi.nlm.nih.gov/38126807/))
-- Hardware-accelerated CNN architectures (ECE 588 coursework)
+- Hardware-accelerated CNN architectures 
 - Edge computing for medical applications
 
 ## 🤝 Team
@@ -305,6 +305,7 @@ For questions or collaboration:
 ---
 
 **Built with ❤️ for Hack With Chicago 2.0**
+
 
 
 
